@@ -9,7 +9,7 @@
 ```
 
 ### Description 
- - The purpose of this file is to contain the logic behind the session route.
+ - The purpose of this file is to contain the logic behind the session route using class _sessionTracker_
 
 ### Inherits 
 - None
