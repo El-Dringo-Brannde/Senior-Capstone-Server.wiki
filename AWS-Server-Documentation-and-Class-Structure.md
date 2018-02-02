@@ -1,5 +1,5 @@
 # AWS-Server Documentation and Class Structure
-# --IN PROGRESS--
+# --WILL DELETE SOON--
 
 * ## index.js
    *
