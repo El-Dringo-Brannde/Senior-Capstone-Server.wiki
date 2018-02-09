@@ -22,7 +22,7 @@
 - ` aggregate(aggregate) ` 
 
 ### Constructor Arguments 
-- `mongo<MongoClient>` : Instantiated mongo instance, that is connected to a databse. 
+- `mongo<MongoClient>` : Instantiated mongo instance, that is connected to a database. 
 - ` collName<string> ` : Collection to connect to in the database
 - ` socket<null> ` : Unused, just there for passing the ` super ` call. 
 
