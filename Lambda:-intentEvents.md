@@ -1,4 +1,4 @@
-## State.js
+## intentEvents.js
 --------
 
 ### Usage 
